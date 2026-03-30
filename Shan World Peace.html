@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmony & Peace | A Vision for the World</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #2d5a27;
+            --mid-green: #4f772d;
+            --light-green: #90a955;
+            --pale-green: #ecf39e;
+            --soft-white: #f8f9fa;
+            --dark-olive: #132a13;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--soft-white);
+            color: var(--dark-olive);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        header {
+            height: 100vh;
+            background: linear-gradient(rgba(45, 90, 39, 0.7), rgba(19, 42, 19, 0.8)), 
+                        url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            margin-bottom: 20px;
+            animation: fadeInDown 1.5s ease-out;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 30px;
+            font-weight: 300;
+            letter-spacing: 1px;
+            animation: fadeInUp 1.5s ease-out;
+        }
+
+        /* Peace Symbol Animation */
+        .peace-icon {
+            width: 80px;
+            height: 80px;
+            fill: white;
+            margin-bottom: 20px;
+            animation: pulse 3s infinite ease-in-out;
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 10%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .quote-section {
+            background-color: var(--pale-green);
+            text-align: center;
+            border-radius: 50px 50px 0 0;
+            margin-top: -50px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .quote-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-style: italic;
+            color: var(--primary-green);
+            margin-bottom: 20px;
+        }
+
+        .author {
+            font-weight: 600;
+            color: var(--mid-green);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            border-bottom: 5px solid var(--light-green);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            color: var(--primary-green);
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* CTA Button */
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background-color: var(--primary-green);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--primary-green);
+            border-color: var(--primary-green);
+        }
+
+        footer {
+            background-color: var(--dark-olive);
+            color: var(--pale-green);
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        /* Animations */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.1); opacity: 1; }
+            100% { transform: scale(1); opacity: 0.8; }
+        }
+
+        /* Interactive Quote Generator */
+        #quote-box {
+            min-height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.5rem; }
+            section { padding: 60px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <svg class="peace-icon" viewBox="0 0 24 24">
+            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 19.31,9.5L12,12L4.69,9.5A8,8 0 0,1 12,4M4.19,11.53L11,13.8V20A8,8 0 0,1 4.19,11.53M13,20V13.8L19.81,11.53A8,8 0 0,1 13,20Z" />
+        </svg>
+        <div class="hero-content">
+            <h1>May Peace Prevail on Earth</h1>
+            <p>Embracing a world where kindness grows, borders fade, and every soul flourishes in the light of harmony.</p>
+            <a href="#vision" class="btn">Explore Our Vision</a>
+        </div>
+    </header>
+
+    <section class="quote-section">
+        <div id="quote-box">
+            <p class="quote-text" id="main-quote">"Peace begins with a smile."</p>
+            <p class="author" id="main-author">— Mother Teresa</p>
+            <button class="btn" style="padding: 8px 20px; font-size: 0.8rem;" onclick="newQuote()">Inspire Me</button>
+        </div>
+    </section>
+
+    <section id="vision">
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; color: var(--primary-green);">Our Shared Journey</h2>
+            <div style="width: 60px; height: 4px; background: var(--light-green); margin: 15px auto;"></div>
+            <p style="max-width: 700px; margin: 0 auto; color: #666;">We believe that peace is not just the absence of conflict, but the presence of justice, empathy, and sustainable growth for all living beings.</p>
+        </div>
+
+        <div class="grid-container">
+            <div class="card">
+                <h3>Universal Empathy</h3>
+                <p>Understanding that beneath our diverse cultures and languages, we all share the same human heart and the same dreams for our children.</p>
+            </div>
+            <div class="card">
+                <h3>Environmental Balance</h3>
+                <p>True peace includes our relationship with Mother Earth. By healing the planet, we create a stable foundation for human prosperity.</p>
+            </div>
+            <div class="card">
+                <h3>Mindful Action</h3>
+                <p>Peace starts within. By cultivating inner stillness and compassion, we radiate a frequency of calm that influences the world around us.</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="background-color: var(--primary-green); color: white; text-align: center; border-radius: 0 0 50px 50px;">
+        <h2 style="font-family: 'Playfair Display', serif; margin-bottom: 20px;">Join the Global Prayer</h2>
+        <p style="margin-bottom: 30px; opacity: 0.9;">"Let us build bridges of understanding instead of walls of fear."</p>
+        <div style="font-size: 1.5rem; font-style: italic; opacity: 0.8;">
+            #WorldPeace #Unity #GreenFuture
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">Global Harmony Initiative</div>
+        <p>© 2023 - 2024. Dedicated to a future without borders of hate.</p>
+        <p style="font-size: 0.8rem; margin-top: 10px; opacity: 0.6;">Designed with love for the human race.</p>
+    </footer>
+
+    <script>
+        const quotes = [
+            { text: "Peace begins with a smile.", author: "Mother Teresa" },
+            { text: "There is no way to peace, peace is the way.", author: "A.J. Muste" },
+            { text: "When the power of love overcomes the love of power, the world will know peace.", author: "Jimi Hendrix" },
+            { text: "An eye for an eye will only make the whole world blind.", author: "Mahatma Gandhi" },
+            { text: "Imagine all the people living life in peace. You may say I'm a dreamer, but I'm not the only one.", author: "John Lennon" },
+            { text: "Peace is not something you wish for; It's something you make, something you do, something you are.", author: "Robert Fulghum" }
+        ];
+
+        function newQuote() {
+            const quoteElement = document.getElementById('main-quote');
+            const authorElement = document.getElementById('main-author');
+            
+            // Fade out
+            quoteElement.style.opacity = 0;
+            authorElement.style.opacity = 0;
+            
+            setTimeout(() => {
+                const randomIndex = Math.floor(Math.random() * quotes.length);
+                quoteElement.innerText = `"${quotes[randomIndex].text}"`;
+                authorElement.innerText = `— ${quotes[randomIndex].author}`;
+                
+                // Fade in
+                quoteElement.style.transition = 'opacity 0.5s';
+                authorElement.style.transition = 'opacity 0.5s';
+                quoteElement.style.opacity = 1;
+                authorElement.style.opacity = 1;
+            }, 500);
+        }
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
